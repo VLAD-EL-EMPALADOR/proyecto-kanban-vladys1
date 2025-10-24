@@ -1,0 +1,3 @@
+Tarea relacionada con el Issue #2: añadir modo oscuro.
+Se ha implementado el cambio de tema y verificado la legibilidad en fondo oscuro.
+Estado: En progreso.
