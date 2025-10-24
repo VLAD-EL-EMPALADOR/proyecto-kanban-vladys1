@@ -1,0 +1,3 @@
+Tarea relacionada con el Issue #1: corregir error visual en la interfaz.
+Se ha revisado el diseño y ajustado el espaciado para mantener la coherencia visual.
+Estado: Completado.
